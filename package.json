@@ -1,0 +1,25 @@
+{
+  "name": "neo-design-patterns-hw-09",
+  "version": "1.0.0",
+  "description": "Домашнє завдання до Теми 9: Шаблонний метод та Ітератор",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "iterate": "ts-node src/main-iterate.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "KaterynaYevych <katerinaevich@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/node-fetch": "^2.6.12",
+    "fast-xml-parser": "^5.2.1",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
